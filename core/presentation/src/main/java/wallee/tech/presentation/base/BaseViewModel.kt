@@ -6,7 +6,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import wallee.tech.presentation.REPLAY_CACHE_0
 
-
 abstract class BaseIntentViewModel<State, Intent>(
     initialState: State,
     replayCache: Int = REPLAY_CACHE_0,
